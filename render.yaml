@@ -3,7 +3,7 @@ services:
     name: synexis-website
     runtime: static
     buildCommand: ""
-    staticPublishPath: .
+    staticPublishPath: ./
     headers:
       - path: /*
         name: X-Frame-Options
