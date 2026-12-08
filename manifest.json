@@ -1,0 +1,43 @@
+{
+  "name": "Synexis Technologies",
+  "short_name": "Synexis",
+  "description": "Web development & digital marketing agency in Dehradun. Websites, apps, SEO, social media and performance campaigns built to bring you enquiries.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#2b4cff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "technology", "marketing"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Start a Project",
+      "short_name": "Project",
+      "description": "Contact us on WhatsApp to start your project",
+      "url": "https://wa.me/918527397361",
+      "icons": [{ "src": "favicon.svg", "sizes": "96x96" }]
+    },
+    {
+      "name": "Our Services",
+      "short_name": "Services",
+      "description": "View all our services",
+      "url": "#services",
+      "icons": [{ "src": "favicon.svg", "sizes": "96x96" }]
+    },
+    {
+      "name": "Our Work",
+      "short_name": "Work",
+      "description": "See our portfolio of websites, apps and reels",
+      "url": "#work",
+      "icons": [{ "src": "favicon.svg", "sizes": "96x96" }]
+    }
+  ]
+}

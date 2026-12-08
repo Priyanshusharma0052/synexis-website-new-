@@ -1,0 +1,11 @@
+# Synexis Technologies - robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://synexis.in/sitemap.xml
+
+# Disallow private/admin areas
+Disallow: /assets/video/
+Disallow: /assets/img/services/
+Disallow: /assets/img/showcase/

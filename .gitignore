@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs (if using build process)
+dist/
+build/
+.next/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.log
+.cache/
+.tmp/
+
+# Vercel
+.vercel/
+
+# Netlify
+.netlify/
+
+# Coverage
+coverage/
+
+# Testing
+.nyc_output/
+
+# Production deployment
+.production/
+
+# Keep important files for deployment
+!.nojekyll
+!favicon.svg
+!manifest.json
+!robots.txt
+!sitemap.xml
